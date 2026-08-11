@@ -1843,10 +1843,30 @@
                 <div class="preview-details-row">
                     <span class="preview-tag" id="prev-div">Division 1</span>
                     <span class="preview-tag" id="prev-group">Group E1</span>
+                    <span class="preview-tag" id="prev-batch">Lab Q1</span>
                     <span class="preview-tag" id="prev-elective">Renewable Energy Engineering</span>
                 </div>
                 <div style="font-size: 0.75rem; color: #64748b; font-family: var(--font-secondary);" id="prev-email">
                     24bch001@spt.pdpu.ac.in
+                </div>
+            </div>
+
+            
+            <!-- Multi-Elective Selector -->
+            <div id="multi-elective-picker" style="display:none; margin-top:0.85rem;">
+                <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.45rem; padding-left:0.1rem;">
+                    <div style="font-size:0.7rem; font-weight:600; letter-spacing:0.08em; color:#94a3b8; text-transform:uppercase;">Select Elective Course</div>
+                    <div style="font-size:0.7rem; color:#6366f1; font-weight:600; display:flex; align-items:center; gap:0.25rem;">
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 15l-6 6m0 0l-6-6m6 6V9a6 6 0 0 1 12 0v3"/></svg>
+                        Tap to choose
+                    </div>
+                </div>
+                <select id="multi-elective-select" onchange="onMultiElectiveChange()" style="width:100%; padding:0.7rem 1rem; border-radius:12px; border:2px solid #6366f1; font-size:0.9rem; font-weight:600; background:#ffffff; color:#0f172a; outline:none; appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236366f1' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 0.9rem center; cursor:pointer; box-shadow:0 0 0 4px rgba(99,102,241,0.12); animation:pulse-border 1.8s ease-in-out infinite;">
+                    <!-- Options added by JS -->
+                </select>
+                <div style="margin-top:0.45rem; font-size:0.73rem; color:#64748b; display:flex; align-items:center; gap:0.3rem; padding-left:0.1rem;">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                    Your timetable will load based on your chosen subject
                 </div>
             </div>
 
@@ -2006,6 +2026,10 @@
                 <div class="profile-badge-item">
                     <span class="badge-label">Group</span>
                     <strong id="badge-group">Group E1</strong>
+                </div>
+                <div class="profile-badge-item">
+                    <span class="badge-label">Lab Batch</span>
+                    <strong id="badge-batch">Q1</strong>
                 </div>
                 <div class="profile-badge-item">
                     <span class="badge-label">Elective</span>
@@ -2176,6 +2200,7 @@
                         "group": "E1",
                         "ped_group": "Q1",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch007@spt.pdpu.ac.in"
             },
             {
@@ -2365,6 +2390,7 @@
                         "group": "E2",
                         "ped_group": "Q1",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch028@spt.pdpu.ac.in"
             },
             {
@@ -2410,6 +2436,7 @@
                         "group": "E2",
                         "ped_group": "Q1",
                         "elective": "sgc",
+"electives": ["ree", "sgc"],
                         "email": "24bch034@spt.pdpu.ac.in"
             },
             {
@@ -2437,6 +2464,7 @@
                         "group": "E2",
                         "ped_group": "Q1",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch037@spt.pdpu.ac.in"
             },
             {
@@ -2536,6 +2564,7 @@
                         "group": "E2",
                         "ped_group": "Q1",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch048@spt.pdpu.ac.in"
             },
             {
@@ -2545,6 +2574,7 @@
                         "group": "E2",
                         "ped_group": "Q1",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch049@spt.pdpu.ac.in"
             },
             {
@@ -2572,6 +2602,7 @@
                         "group": "E3",
                         "ped_group": "Q2",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch052@spt.pdpu.ac.in"
             },
             {
@@ -2626,6 +2657,7 @@
                         "group": "E3",
                         "ped_group": "Q2",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch059@spt.pdpu.ac.in"
             },
             {
@@ -2743,6 +2775,7 @@
                         "group": "E3",
                         "ped_group": "Q2",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch072@spt.pdpu.ac.in"
             },
             {
@@ -2914,6 +2947,7 @@
                         "group": "E4",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch091@spt.pdpu.ac.in"
             },
             {
@@ -2950,6 +2984,7 @@
                         "group": "E4",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch095@spt.pdpu.ac.in"
             },
             {
@@ -3031,6 +3066,7 @@
                         "group": "E5",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch104@spt.pdpu.ac.in"
             },
             {
@@ -3076,6 +3112,7 @@
                         "group": "E5",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch109@spt.pdpu.ac.in"
             },
             {
@@ -3085,6 +3122,7 @@
                         "group": "E5",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch110@spt.pdpu.ac.in"
             },
             {
@@ -3121,6 +3159,7 @@
                         "group": "E5",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch114@spt.pdpu.ac.in"
             },
             {
@@ -3130,6 +3169,7 @@
                         "group": "E5",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch115@spt.pdpu.ac.in"
             },
             {
@@ -3193,6 +3233,7 @@
                         "group": "E5",
                         "ped_group": "Q3",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch122@spt.pdpu.ac.in"
             },
             {
@@ -3238,6 +3279,7 @@
                         "group": "E6",
                         "ped_group": "Q4",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch128@spt.pdpu.ac.in"
             },
             {
@@ -3301,6 +3343,7 @@
                         "group": "E6",
                         "ped_group": "Q4",
                         "elective": "sgc",
+"electives": ["ree", "sgc"],
                         "email": "24bch135@spt.pdpu.ac.in"
             },
             {
@@ -3310,6 +3353,7 @@
                         "group": "E6",
                         "ped_group": "Q4",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch136@spt.pdpu.ac.in"
             },
             {
@@ -3319,6 +3363,7 @@
                         "group": "E6",
                         "ped_group": "Q4",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch137@spt.pdpu.ac.in"
             },
             {
@@ -3427,6 +3472,7 @@
                         "group": "E7",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch150@spt.pdpu.ac.in"
             },
             {
@@ -3526,6 +3572,7 @@
                         "group": "E7",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch161@spt.pdpu.ac.in"
             },
             {
@@ -3535,6 +3582,7 @@
                         "group": "E7",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch162@spt.pdpu.ac.in"
             },
             {
@@ -3553,6 +3601,7 @@
                         "group": "E7",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch165@spt.pdpu.ac.in"
             },
             {
@@ -3688,6 +3737,7 @@
                         "group": "E8",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch181@spt.pdpu.ac.in"
             },
             {
@@ -3697,6 +3747,7 @@
                         "group": "E8",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch182@spt.pdpu.ac.in"
             },
             {
@@ -3769,6 +3820,7 @@
                         "group": "E8",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch191@spt.pdpu.ac.in"
             },
             {
@@ -3787,6 +3839,7 @@
                         "group": "E8",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch193@spt.pdpu.ac.in"
             },
             {
@@ -3814,6 +3867,7 @@
                         "group": "E8",
                         "ped_group": "Q5",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch196@spt.pdpu.ac.in"
             },
             {
@@ -3841,6 +3895,7 @@
                         "group": "E9",
                         "ped_group": "Q6",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch199@spt.pdpu.ac.in"
             },
             {
@@ -3850,6 +3905,7 @@
                         "group": "E9",
                         "ped_group": "Q6",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch201d@spt.pdpu.ac.in"
             },
             {
@@ -3859,6 +3915,7 @@
                         "group": "E9",
                         "ped_group": "Q6",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch202d@spt.pdpu.ac.in"
             },
             {
@@ -3886,6 +3943,7 @@
                         "group": "E9",
                         "ped_group": "Q6",
                         "elective": "prpc",
+"electives": ["ree", "prpc"],
                         "email": "24bch205d@spt.pdpu.ac.in"
             },
             {
@@ -5524,32 +5582,69 @@
 
             const previewCard = document.getElementById("student-preview");
             const btn = document.getElementById("login-submit-btn");
+            const picker = document.getElementById("multi-elective-picker");
+            const pickerSelect = document.getElementById("multi-elective-select");
 
             if (matched) {
                 document.getElementById("prev-name").innerText = matched.name;
                 document.getElementById("prev-div").innerText = `Division ${matched.div}`;
                 document.getElementById("prev-group").innerText = `Group ${matched.group}`;
-                document.getElementById("prev-elective").innerText = electiveNames[matched.elective];
+                document.getElementById("prev-batch").innerText = `Lab ${matched.ped_group || "—"}`;
                 document.getElementById("prev-email").innerText = matched.email;
+
+                // Multi-elective detection — show all 3 elective options for multi-elective students
+                const isMulti = matched.electives && matched.electives.length > 1;
+                if (isMulti) {
+                    pickerSelect.innerHTML = "";
+                    const allElectives = ["ree", "sgc", "prpc"];
+                    allElectives.forEach(eKey => {
+                        const opt = document.createElement("option");
+                        opt.value = eKey;
+                        opt.text = electiveNames[eKey] || eKey.toUpperCase();
+                        if (eKey === matched.elective) opt.selected = true;
+                        pickerSelect.appendChild(opt);
+                    });
+                    picker.style.display = "block";
+                    document.getElementById("prev-elective").innerText = electiveNames[pickerSelect.value];
+                } else {
+                    picker.style.display = "none";
+                    document.getElementById("prev-elective").innerText = electiveNames[matched.elective];
+                }
 
                 previewCard.style.display = "flex";
                 btn.disabled = false;
                 btn.dataset.roll = matched.roll;
             } else {
                 previewCard.style.display = "none";
+                picker.style.display = "none";
                 btn.disabled = true;
             }
+        }
+
+        function onMultiElectiveChange() {
+            const pickerSelect = document.getElementById("multi-elective-select");
+            document.getElementById("prev-elective").innerText = electiveNames[pickerSelect.value];
         }
 
         function confirmStudentLogin() {
             const btn = document.getElementById("login-submit-btn");
             const roll = btn.dataset.roll;
             const student = studentDatabase.find(s => s.roll === roll);
-            if (student) {
-                localStorage.setItem("chemical_user_roll", student.roll);
-                document.getElementById("login-modal").classList.add("hidden");
-                applyStudentProfile(student, true); // Show first-time welcome animation!
+            if (!student) return;
+
+            // Determine final elective: use picker if multi-elective
+            const picker = document.getElementById("multi-elective-picker");
+            const pickerSelect = document.getElementById("multi-elective-select");
+            let finalElective = student.elective;
+            if (student.electives && student.electives.length > 1 && picker.style.display !== "none") {
+                finalElective = pickerSelect.value;
             }
+
+            localStorage.setItem("chemical_user_roll", student.roll);
+            localStorage.setItem("chemical_user_elective", finalElective);
+
+            document.getElementById("login-modal").classList.add("hidden");
+            applyStudentProfile({ ...student, elective: finalElective }, true);
         }
 
         // Apply Student Profile Data & Update Badge Bar
@@ -5565,6 +5660,7 @@
             // Update Header Profile Badge Bar
             document.getElementById("badge-div").innerText = `Div ${student.div}`;
             document.getElementById("badge-group").innerText = `Group ${student.group}`;
+            document.getElementById("badge-batch").innerText = student.ped_group || "—";
             document.getElementById("badge-elective").innerText = electiveNames[student.elective];
 
             // Header profile chip updates
