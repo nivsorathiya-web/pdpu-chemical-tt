@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+    <linearGradient id="benzeneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="piGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  
+  <!-- Outer C-H Radiating Bonds -->
+  <line x1="372.9" y1="188.5" x2="405.8" y2="169.5" stroke="#06b6d4" stroke-width="12" stroke-linecap="round"/>
+  <line x1="372.9" y1="323.5" x2="405.8" y2="342.5" stroke="#06b6d4" stroke-width="12" stroke-linecap="round"/>
+  <line x1="256.0" y1="391.0" x2="256.0" y2="429.0" stroke="#06b6d4" stroke-width="12" stroke-linecap="round"/>
+  <line x1="139.1" y1="323.5" x2="106.2" y2="342.5" stroke="#06b6d4" stroke-width="12" stroke-linecap="round"/>
+  <line x1="139.1" y1="188.5" x2="106.2" y2="169.5" stroke="#06b6d4" stroke-width="12" stroke-linecap="round"/>
+  <line x1="256.0" y1="121.0" x2="256.0" y2="83.0" stroke="#06b6d4" stroke-width="12" stroke-linecap="round"/>
+  <!-- Benzene Main Ring -->
+  <polygon points="372.9,188.5 372.9,323.5 256.0,391.0 139.1,323.5 139.1,188.5 256.0,121.0 " fill="none" stroke="url(#benzeneGrad)" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Alternating Double Bonds -->
+  <line x1="349.5" y1="202.0" x2="349.5" y2="310.0" stroke="#06b6d4" stroke-width="10" stroke-linecap="round"/>
+  <line x1="256.0" y1="364.0" x2="162.5" y2="310.0" stroke="#06b6d4" stroke-width="10" stroke-linecap="round"/>
+  <line x1="162.5" y1="202.0" x2="256.0" y2="148.0" stroke="#06b6d4" stroke-width="10" stroke-linecap="round"/>
+  <!-- Aromatic Pi Electron Inner Ring -->
+  <circle cx="256" cy="256" r="85" fill="none" stroke="url(#piGrad)" stroke-width="10" filter="url(#glow)"/>
+  <!-- Carbon Atom Nodes -->
+  <circle cx="372.9" cy="188.5" r="14" fill="#06b6d4" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="372.9" cy="323.5" r="14" fill="#06b6d4" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="256.0" cy="391.0" r="14" fill="#06b6d4" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="139.1" cy="323.5" r="14" fill="#06b6d4" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="139.1" cy="188.5" r="14" fill="#06b6d4" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="256.0" cy="121.0" r="14" fill="#06b6d4" stroke="#ffffff" stroke-width="4"/>
+</svg>
