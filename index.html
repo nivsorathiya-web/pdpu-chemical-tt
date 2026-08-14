@@ -14,6 +14,27 @@
         })();
     </script>
 
+        <!-- ⚡ Silent Automatic PWA & App Icon Cache-Buster Engine (iOS & Android) -->
+    <script>
+        (function() {
+            const ICON_VERSION = "2.1_chemical";
+            try {
+                if (localStorage.getItem("pwa_icon_ver") !== ICON_VERSION) {
+                    localStorage.setItem("pwa_icon_ver", ICON_VERSION);
+                    if ('caches' in window) {
+                        caches.keys().then(function(keys) {
+                            keys.forEach(function(k) { caches.delete(k); });
+                        });
+                    }
+                    if ('serviceWorker' in navigator) {
+                        navigator.serviceWorker.getRegistrations().then(function(regs) {
+                            regs.forEach(function(r) { r.update(); });
+                        });
+                    }
+                }
+            } catch (e) {}
+        })();
+    </script>
     <title>Chemical Engineering Timetable</title>
     
     <!-- Google Fonts -->
